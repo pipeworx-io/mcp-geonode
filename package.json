@@ -1,0 +1,33 @@
+{
+  "name": "@pipeworx/mcp-geonode",
+  "version": "0.1.0",
+  "description": "Geonode Scraper API: fetch a page as Markdown or HTML, map a site's URLs, crawl a site, run a web search.",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./tools.json": "./tools.json",
+    "./package.json": "./package.json"
+  },
+  "bin": {
+    "mcp-geonode": "bin/cli.js"
+  },
+  "files": ["bin/", "lib/", "tools.json", "server.json"],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": ["mcp", "mcp-server", "model-context-protocol", "pipeworx", "geonode"],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pipeworx-io/mcp-geonode.git"
+  },
+  "mcpName": "io.github.pipeworx-io/geonode",
+  "pipeworx": {
+    "mode": "gateway",
+    "slug": "geonode",
+    "gatewaySlug": "geonode",
+    "sourceHash": "v1-b723d4f5fd34d566393570f2bd73665c7a16f0536680110a4879887152fd2028",
+    "sourceCommit": "b4156a165e07b8ad396206f355c8bd702605cb91"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.pipeworx-io/geonode",
+  "title": "Geonode",
+  "description": "Geonode Scraper API: fetch a page as Markdown or HTML, map a site's URLs, crawl a site, run a web…",
+  "version": "0.1.0",
+  "websiteUrl": "https://pipeworx.io/packs/geonode",
+  "repository": {
+    "url": "https://github.com/pipeworx-io/mcp-geonode",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://gateway.pipeworx.io/geonode/mcp"
+    }
+  ]
+}
